@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250">
+  <rect width="250" height="250" rx="20" fill="#221e35"/>
+  <g fill="#f3f0ff">
+    <rect x="15" y="15" width="40" height="40" rx="6"/><rect x="60" y="15" width="40" height="40" rx="6"/><rect x="105" y="15" width="40" height="40" rx="6"/><rect x="150" y="15" width="40" height="40" rx="6"/><rect x="195" y="15" width="40" height="40" rx="6"/>
+    <rect x="15" y="60" width="40" height="40" rx="6"/><rect x="105" y="60" width="40" height="40" rx="6"/><rect x="195" y="60" width="40" height="40" rx="6"/>
+    <rect x="15" y="105" width="40" height="40" rx="6"/><rect x="60" y="105" width="40" height="40" rx="6"/><rect x="105" y="105" width="40" height="40" rx="6"/><rect x="150" y="105" width="40" height="40" rx="6"/><rect x="195" y="105" width="40" height="40" rx="6"/>
+    <rect x="15" y="150" width="40" height="40" rx="6"/><rect x="105" y="150" width="40" height="40" rx="6"/><rect x="195" y="150" width="40" height="40" rx="6"/>
+    <rect x="15" y="195" width="40" height="40" rx="6"/><rect x="60" y="195" width="40" height="40" rx="6"/><rect x="105" y="195" width="40" height="40" rx="6"/><rect x="150" y="195" width="40" height="40" rx="6"/><rect x="195" y="195" width="40" height="40" rx="6"/>
+  </g>
+  <g fill="#3a3456">
+    <rect x="60" y="60" width="40" height="40" rx="6"/><rect x="150" y="60" width="40" height="40" rx="6"/>
+    <rect x="60" y="150" width="40" height="40" rx="6"/><rect x="150" y="150" width="40" height="40" rx="6"/>
+  </g>
+  <rect x="15" y="105" width="220" height="40" rx="6" fill="none" stroke="#ffb547" stroke-width="4"/>
+  <g font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#14121f" text-anchor="middle">
+    <text x="35" y="135">E</text><text x="80" y="135">L</text><text x="125" y="135">I</text><text x="170" y="135">T</text><text x="215" y="135">E</text>
+  </g>
+</svg>

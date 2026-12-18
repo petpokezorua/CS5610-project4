@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: hoangho-arcade-p4
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: node build
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: API_URL
+        sync: false # e.g. https://hoangho-arcade-api-p4.onrender.com
+      - key: PUBLIC_WS_URL
+        sync: false # e.g. wss://hoangho-arcade-api-p4.onrender.com/ws
+      - key: ORIGIN
+        sync: false # e.g. https://hoangho-arcade-p4.onrender.com
